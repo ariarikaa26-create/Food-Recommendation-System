@@ -1,0 +1,203 @@
+restaurant_id,restaurant_name,city,cuisines,avg_cost_for_two,rating,votes,rest_type,price_category,online_order,table_booking
+2,Urban Tadka,Jaipur,North Indian,587,4.4,582,Cafe,Mid,Yes,No
+3,Golden Fork,Delhi,Fast Food,1442,4.3,1159,Cafe,Mid,No,Yes
+4,Royal Dine,Bangalore,North Indian,729,4.3,1158,Quick Bites,Premium,No,No
+5,Flavour Town,Chennai,Mughlai,684,3.4,281,Fine Dining,Budget,No,Yes
+6,Saffron Kitchen,Bangalore,Italian,391,4.4,1002,Casual Dining,Mid,Yes,No
+7,The Curry House,Kolkata,Street Food,448,3.6,692,Cafe,Budget,Yes,Yes
+8,Taste of India,Kolkata,Mughlai,1381,3.9,214,Quick Bites,Budget,No,No
+9,City Bites,Mumbai,Italian,517,3.9,892,Cafe,Budget,No,Yes
+10,Hungry Hub,Delhi,Chinese,361,4.2,346,Casual Dining,Mid,No,No
+11,Masala Magic,Hyderabad,Street Food,813,4.7,279,Cafe,Premium,Yes,No
+12,Food Fiesta,Bangalore,Fast Food,741,4.0,923,Fine Dining,Budget,No,Yes
+13,Aroma Delight,Ahmedabad,Chinese,1208,4.1,292,Quick Bites,Mid,Yes,Yes
+14,The Food Lounge,Jaipur,North Indian,1120,3.7,665,Fine Dining,Budget,Yes,Yes
+15,Savory Street,Hyderabad,Fast Food,1427,3.9,165,Quick Bites,Mid,Yes,Yes
+16,Fusion Feast,Kolkata,South Indian,215,4.4,375,Fine Dining,Mid,Yes,Yes
+17,Grand Thali,Pune,South Indian,771,4.4,606,Casual Dining,Mid,No,No
+18,Heritage Kitchen,Delhi,Italian,245,4.1,217,Casual Dining,Premium,No,No
+19,The Spice Route,Pune,Fast Food,903,4.7,910,Quick Bites,Premium,No,No
+20,Zesty Zing,Delhi,South Indian,905,4.0,355,Cafe,Budget,No,Yes
+21,Biryani Blues,Lucknow,Mughlai,1373,4.2,1006,Quick Bites,Mid,Yes,Yes
+22,Chaat Junction,Ahmedabad,Italian,718,4.7,894,Fine Dining,Premium,No,Yes
+23,Tandoori Treats,Lucknow,Cafe,833,4.0,204,Quick Bites,Premium,No,No
+24,The Dining Room,Pune,North Indian,1446,4.6,807,Cafe,Premium,No,No
+25,Epicurean Spot,Ahmedabad,Chinese,622,3.9,331,Cafe,Budget,Yes,Yes
+26,Culinary Corner,Hyderabad,Chinese,1212,4.8,185,Cafe,Premium,Yes,No
+27,The Hungry Spoon,Pune,Chinese,859,4.0,867,Cafe,Mid,No,No
+28,Fresh Feast,Mumbai,North Indian,275,4.1,463,Cafe,Premium,Yes,No
+29,Desi Aroma,Bangalore,North Indian,328,4.7,532,Cafe,Premium,No,No
+30,Flame & Grill,Kolkata,Cafe,887,4.7,501,Casual Dining,Premium,No,Yes
+31,Garden Grub,Kolkata,Street Food,1181,4.4,648,Cafe,Mid,No,No
+32,Plate Paradise,Bangalore,Chinese,1370,3.8,344,Fine Dining,Budget,No,No
+33,Dine Divine,Chennai,Italian,1192,4.0,644,Casual Dining,Budget,No,Yes
+34,Rustic Rasoi,Bangalore,Cafe,1329,3.9,208,Fine Dining,Mid,Yes,Yes
+35,The Urban Plate,Jaipur,Chinese,890,3.6,152,Quick Bites,Budget,Yes,No
+36,Mouthful Mansion,Hyderabad,Mughlai,707,4.8,511,Fine Dining,Premium,Yes,No
+37,The Taste Bud,Kolkata,Fast Food,1141,4.1,403,Fine Dining,Budget,No,Yes
+38,Sizzle & Serve,Jaipur,Cafe,1159,4.1,749,Quick Bites,Premium,Yes,No
+39,Heavenly Bites,Chennai,Fast Food,436,3.9,686,Cafe,Budget,No,Yes
+40,The Food Court,Kolkata,South Indian,1092,4.5,98,Casual Dining,Premium,No,Yes
+41,Spice Villa 2,Pune,Chinese,309,4.2,296,Casual Dining,Mid,Yes,Yes
+42,Urban Tadka 2,Ahmedabad,Chinese,646,4.3,470,Quick Bites,Premium,Yes,No
+43,Golden Fork 2,Ahmedabad,South Indian,580,3.7,341,Casual Dining,Budget,Yes,Yes
+44,Royal Dine 2,Delhi,Italian,1185,3.8,245,Fine Dining,Mid,No,Yes
+45,Flavour Town 2,Lucknow,North Indian,712,4.4,1114,Quick Bites,Premium,No,No
+46,Saffron Kitchen 2,Hyderabad,Cafe,1054,4.0,433,Casual Dining,Premium,No,No
+47,The Curry House 2,Jaipur,Mughlai,326,4.0,136,Cafe,Budget,No,Yes
+48,Taste of India 2,Hyderabad,Cafe,377,3.5,216,Cafe,Budget,No,No
+49,City Bites 2,Chennai,South Indian,864,4.1,348,Fine Dining,Budget,Yes,No
+50,Hungry Hub 2,Delhi,Cafe,1240,4.0,1086,Cafe,Mid,Yes,No
+51,Masala Magic 2,Ahmedabad,Cafe,1003,4.1,220,Cafe,Mid,No,No
+52,Food Fiesta 2,Kolkata,Mughlai,1163,4.1,300,Quick Bites,Premium,No,No
+53,Aroma Delight 2,Jaipur,South Indian,619,4.4,479,Casual Dining,Premium,No,Yes
+54,The Food Lounge 2,Ahmedabad,Fast Food,731,3.4,388,Casual Dining,Budget,Yes,No
+55,Savory Street 2,Ahmedabad,Cafe,1038,3.6,922,Quick Bites,Budget,Yes,Yes
+56,Fusion Feast 2,Mumbai,Mughlai,1110,3.7,200,Quick Bites,Budget,Yes,Yes
+57,Grand Thali 2,Pune,Fast Food,1086,4.5,537,Cafe,Premium,Yes,No
+58,Heritage Kitchen 2,Jaipur,Street Food,645,3.4,309,Cafe,Budget,Yes,Yes
+59,The Spice Route 2,Delhi,Street Food,753,4.5,103,Cafe,Premium,No,Yes
+60,Zesty Zing 2,Delhi,South Indian,377,3.6,983,Fine Dining,Budget,No,Yes
+61,Biryani Blues 2,Ahmedabad,South Indian,770,4.1,1189,Quick Bites,Premium,Yes,No
+62,Chaat Junction 2,Ahmedabad,Chinese,622,4.7,867,Casual Dining,Premium,Yes,No
+63,Tandoori Treats 2,Delhi,Chinese,690,3.5,353,Quick Bites,Budget,Yes,No
+64,The Dining Room 2,Chennai,Cafe,276,3.8,306,Quick Bites,Mid,No,Yes
+65,Epicurean Spot 2,Hyderabad,Chinese,1095,4.2,437,Casual Dining,Mid,Yes,No
+66,Culinary Corner 2,Pune,Street Food,352,4.4,922,Quick Bites,Mid,Yes,Yes
+67,The Hungry Spoon 2,Chennai,Italian,1089,4.3,954,Casual Dining,Mid,Yes,No
+68,Fresh Feast 2,Bangalore,North Indian,230,3.5,1168,Quick Bites,Budget,No,No
+69,Desi Aroma 2,Chennai,South Indian,723,4.4,290,Casual Dining,Premium,No,Yes
+70,Flame & Grill 2,Hyderabad,Italian,1246,3.9,439,Quick Bites,Mid,Yes,No
+71,Garden Grub 2,Chennai,South Indian,971,4.0,423,Fine Dining,Budget,No,No
+72,Plate Paradise 2,Mumbai,Cafe,249,4.4,353,Cafe,Premium,No,Yes
+73,Dine Divine 2,Delhi,North Indian,564,4.4,722,Cafe,Mid,No,No
+74,Rustic Rasoi 2,Lucknow,Street Food,1126,3.9,1163,Cafe,Budget,No,No
+75,The Urban Plate 2,Pune,South Indian,560,3.9,390,Cafe,Budget,Yes,Yes
+76,Mouthful Mansion 2,Bangalore,Street Food,1406,4.1,751,Cafe,Mid,No,Yes
+77,The Taste Bud 2,Pune,Fast Food,1190,3.7,721,Fine Dining,Budget,No,No
+78,Sizzle & Serve 2,Mumbai,Italian,895,4.1,744,Cafe,Budget,Yes,No
+79,Heavenly Bites 2,Jaipur,Chinese,1465,4.3,1056,Quick Bites,Mid,No,No
+80,The Food Court 2,Bangalore,South Indian,1299,3.5,1086,Fine Dining,Budget,No,Yes
+81,Spice Villa 3,Delhi,Chinese,1349,4.7,1013,Casual Dining,Premium,Yes,No
+82,Urban Tadka 3,Jaipur,Fast Food,393,4.6,896,Fine Dining,Premium,Yes,Yes
+83,Golden Fork 3,Mumbai,Mughlai,523,4.0,737,Fine Dining,Budget,No,Yes
+84,Royal Dine 3,Hyderabad,South Indian,640,3.5,410,Casual Dining,Budget,No,Yes
+85,Flavour Town 3,Ahmedabad,Italian,212,3.9,134,Fine Dining,Budget,No,No
+86,Saffron Kitchen 3,Lucknow,South Indian,943,4.7,904,Casual Dining,Premium,No,Yes
+87,The Curry House 3,Kolkata,Chinese,363,4.0,1041,Casual Dining,Mid,No,No
+88,Taste of India 3,Jaipur,Street Food,318,4.5,839,Cafe,Premium,Yes,No
+89,City Bites 3,Delhi,Street Food,1365,4.4,606,Fine Dining,Premium,Yes,Yes
+90,Hungry Hub 3,Kolkata,Fast Food,1015,3.9,749,Fine Dining,Mid,No,No
+91,Masala Magic 3,Ahmedabad,Italian,960,4.1,1134,Fine Dining,Budget,Yes,Yes
+92,Food Fiesta 3,Hyderabad,Fast Food,1135,4.0,306,Casual Dining,Mid,No,No
+93,Aroma Delight 3,Chennai,Chinese,711,3.6,403,Quick Bites,Budget,Yes,No
+94,The Food Lounge 3,Delhi,Mughlai,916,4.3,870,Fine Dining,Mid,No,No
+95,Savory Street 3,Bangalore,South Indian,595,4.3,305,Casual Dining,Mid,No,No
+96,Fusion Feast 3,Mumbai,Italian,1201,4.3,1057,Casual Dining,Premium,Yes,No
+97,Grand Thali 3,Kolkata,Mughlai,890,4.5,1003,Cafe,Premium,No,No
+98,Heritage Kitchen 3,Bangalore,North Indian,751,4.5,1177,Quick Bites,Mid,Yes,Yes
+99,The Spice Route 3,Ahmedabad,Cafe,1420,3.4,514,Quick Bites,Budget,No,No
+100,Zesty Zing 3,Delhi,Mughlai,1326,4.3,812,Fine Dining,Mid,Yes,Yes
+101,Biryani Blues 3,Delhi,Cafe,585,4.1,161,Quick Bites,Budget,No,Yes
+102,Chaat Junction 3,Kolkata,North Indian,1321,3.8,1031,Cafe,Mid,Yes,No
+103,Tandoori Treats 3,Chennai,Italian,361,4.2,735,Fine Dining,Budget,Yes,Yes
+104,The Dining Room 3,Pune,Street Food,877,4.2,569,Cafe,Budget,No,Yes
+105,Epicurean Spot 3,Kolkata,Chinese,937,4.1,897,Fine Dining,Budget,Yes,No
+106,Culinary Corner 3,Delhi,Street Food,1344,3.9,218,Casual Dining,Budget,Yes,Yes
+107,The Hungry Spoon 3,Chennai,Street Food,924,4.2,979,Cafe,Mid,Yes,No
+108,Fresh Feast 3,Delhi,North Indian,224,4.0,895,Casual Dining,Premium,Yes,Yes
+109,Desi Aroma 3,Bangalore,Fast Food,1057,4.8,178,Cafe,Premium,Yes,Yes
+110,Flame & Grill 3,Hyderabad,North Indian,316,4.1,632,Fine Dining,Mid,No,Yes
+111,Garden Grub 3,Mumbai,South Indian,567,4.6,350,Cafe,Premium,No,No
+112,Plate Paradise 3,Bangalore,Italian,342,3.7,802,Casual Dining,Budget,No,No
+113,Dine Divine 3,Pune,South Indian,1370,4.0,863,Casual Dining,Mid,Yes,Yes
+114,Rustic Rasoi 3,Hyderabad,South Indian,1410,4.4,1175,Fine Dining,Premium,No,No
+115,The Urban Plate 3,Ahmedabad,Street Food,698,4.3,606,Cafe,Mid,No,Yes
+116,Mouthful Mansion 3,Chennai,North Indian,1481,4.8,983,Fine Dining,Premium,Yes,Yes
+117,The Taste Bud 3,Pune,Cafe,1085,3.9,294,Casual Dining,Mid,No,Yes
+118,Sizzle & Serve 3,Bangalore,Cafe,690,3.8,440,Cafe,Budget,No,Yes
+119,Heavenly Bites 3,Delhi,Chinese,851,3.6,1084,Quick Bites,Budget,Yes,Yes
+120,The Food Court 3,Kolkata,North Indian,658,4.0,864,Casual Dining,Budget,Yes,No
+121,Spice Villa 4,Pune,Chinese,627,3.9,711,Casual Dining,Mid,Yes,No
+122,Urban Tadka 4,Ahmedabad,North Indian,1007,3.8,762,Cafe,Budget,Yes,Yes
+123,Golden Fork 4,Bangalore,Mughlai,246,4.3,180,Quick Bites,Mid,Yes,Yes
+124,Royal Dine 4,Bangalore,Italian,670,4.5,268,Cafe,Mid,Yes,No
+125,Flavour Town 4,Lucknow,Italian,872,4.3,1041,Quick Bites,Mid,Yes,No
+126,Saffron Kitchen 4,Jaipur,Mughlai,900,4.4,605,Quick Bites,Mid,Yes,Yes
+127,The Curry House 4,Kolkata,South Indian,1462,4.6,135,Fine Dining,Premium,No,Yes
+128,Taste of India 4,Bangalore,Italian,1122,4.6,310,Cafe,Premium,Yes,No
+129,City Bites 4,Kolkata,Fast Food,585,4.7,214,Quick Bites,Premium,Yes,No
+130,Hungry Hub 4,Hyderabad,Chinese,545,4.2,601,Casual Dining,Mid,Yes,Yes
+131,Masala Magic 4,Hyderabad,Street Food,1408,4.4,1198,Cafe,Mid,Yes,Yes
+132,Food Fiesta 4,Delhi,Fast Food,988,4.0,645,Cafe,Mid,Yes,No
+133,Aroma Delight 4,Ahmedabad,South Indian,809,4.0,516,Fine Dining,Mid,No,No
+134,The Food Lounge 4,Kolkata,Fast Food,673,4.0,664,Cafe,Budget,No,Yes
+135,Savory Street 4,Lucknow,Chinese,866,3.9,1011,Quick Bites,Budget,No,No
+136,Fusion Feast 4,Mumbai,South Indian,644,4.0,204,Casual Dining,Budget,Yes,Yes
+137,Grand Thali 4,Ahmedabad,North Indian,856,3.4,1149,Quick Bites,Budget,No,No
+138,Heritage Kitchen 4,Ahmedabad,Street Food,1331,4.4,652,Casual Dining,Premium,Yes,Yes
+139,The Spice Route 4,Kolkata,North Indian,865,3.9,1003,Casual Dining,Mid,No,Yes
+140,Zesty Zing 4,Pune,Street Food,1489,4.6,385,Quick Bites,Premium,No,Yes
+141,Biryani Blues 4,Delhi,North Indian,1162,4.1,927,Quick Bites,Mid,No,No
+142,Chaat Junction 4,Ahmedabad,Italian,411,4.6,191,Casual Dining,Premium,Yes,Yes
+143,Tandoori Treats 4,Lucknow,Cafe,868,4.6,341,Casual Dining,Premium,Yes,Yes
+144,The Dining Room 4,Pune,Italian,710,4.1,491,Cafe,Premium,No,No
+145,Epicurean Spot 4,Delhi,Cafe,562,4.2,458,Cafe,Premium,No,No
+146,Culinary Corner 4,Lucknow,Mughlai,1201,3.8,831,Quick Bites,Mid,No,No
+147,The Hungry Spoon 4,Delhi,Cafe,1395,4.5,219,Casual Dining,Premium,Yes,No
+148,Fresh Feast 4,Pune,Chinese,821,3.6,530,Casual Dining,Budget,Yes,No
+149,Desi Aroma 4,Ahmedabad,Mughlai,259,4.2,626,Quick Bites,Budget,Yes,No
+150,Flame & Grill 4,Pune,Fast Food,1040,4.4,856,Cafe,Mid,No,No
+151,Garden Grub 4,Pune,Chinese,1223,3.9,1009,Casual Dining,Budget,No,Yes
+152,Plate Paradise 4,Bangalore,Chinese,972,4.1,929,Casual Dining,Mid,Yes,Yes
+153,Dine Divine 4,Jaipur,Street Food,270,4.5,1076,Casual Dining,Mid,No,No
+154,Rustic Rasoi 4,Delhi,South Indian,1249,4.0,735,Quick Bites,Budget,No,No
+155,The Urban Plate 4,Hyderabad,Italian,348,4.3,997,Quick Bites,Premium,Yes,No
+156,Mouthful Mansion 4,Pune,Cafe,775,3.7,385,Cafe,Budget,Yes,No
+157,The Taste Bud 4,Lucknow,Cafe,1476,3.9,628,Quick Bites,Mid,Yes,Yes
+158,Sizzle & Serve 4,Delhi,South Indian,1301,3.8,213,Casual Dining,Budget,No,No
+159,Heavenly Bites 4,Bangalore,Mughlai,241,4.3,716,Casual Dining,Mid,Yes,No
+160,The Food Court 4,Bangalore,Chinese,351,4.1,997,Cafe,Premium,No,Yes
+161,Spice Villa 5,Kolkata,Street Food,1050,4.4,277,Quick Bites,Premium,Yes,Yes
+162,Urban Tadka 5,Chennai,North Indian,956,4.3,546,Fine Dining,Mid,Yes,Yes
+163,Golden Fork 5,Lucknow,North Indian,870,4.0,828,Quick Bites,Budget,Yes,Yes
+164,Royal Dine 5,Mumbai,Cafe,941,4.0,822,Quick Bites,Mid,Yes,Yes
+165,Flavour Town 5,Ahmedabad,South Indian,1007,4.1,238,Fine Dining,Budget,Yes,Yes
+166,Saffron Kitchen 5,Ahmedabad,Cafe,1499,3.8,564,Quick Bites,Budget,Yes,No
+167,The Curry House 5,Hyderabad,South Indian,1310,4.4,663,Cafe,Mid,Yes,No
+168,Taste of India 5,Jaipur,Fast Food,922,4.1,284,Cafe,Mid,Yes,No
+169,City Bites 5,Ahmedabad,Cafe,351,4.5,701,Quick Bites,Premium,Yes,No
+170,Hungry Hub 5,Ahmedabad,Fast Food,1365,4.4,470,Fine Dining,Mid,No,No
+171,Masala Magic 5,Delhi,Street Food,571,4.0,277,Cafe,Budget,No,No
+172,Food Fiesta 5,Ahmedabad,Street Food,397,3.5,585,Cafe,Budget,Yes,Yes
+173,Aroma Delight 5,Jaipur,Mughlai,1319,4.4,647,Fine Dining,Mid,No,No
+174,The Food Lounge 5,Mumbai,Fast Food,993,4.2,402,Fine Dining,Budget,Yes,Yes
+175,Savory Street 5,Kolkata,Mughlai,1211,3.8,808,Quick Bites,Mid,Yes,Yes
+176,Fusion Feast 5,Delhi,Mughlai,1456,3.8,134,Cafe,Mid,No,No
+177,Grand Thali 5,Chennai,South Indian,1015,4.2,375,Cafe,Premium,Yes,No
+178,Heritage Kitchen 5,Pune,Fast Food,1162,4.3,102,Fine Dining,Premium,No,No
+179,The Spice Route 5,Bangalore,Fast Food,1285,3.9,142,Casual Dining,Budget,Yes,No
+180,Zesty Zing 5,Mumbai,South Indian,1458,4.5,533,Casual Dining,Mid,Yes,Yes
+181,Biryani Blues 5,Lucknow,Italian,318,4.2,474,Fine Dining,Mid,Yes,Yes
+182,Chaat Junction 5,Mumbai,Mughlai,929,4.0,1195,Fine Dining,Budget,No,No
+183,Tandoori Treats 5,Jaipur,Mughlai,515,4.5,1149,Quick Bites,Premium,No,No
+184,The Dining Room 5,Ahmedabad,Mughlai,419,4.5,705,Fine Dining,Premium,No,Yes
+185,Epicurean Spot 5,Kolkata,Cafe,546,4.5,704,Casual Dining,Premium,No,Yes
+186,Culinary Corner 5,Kolkata,Fast Food,464,4.2,796,Fine Dining,Premium,No,Yes
+187,The Hungry Spoon 5,Kolkata,South Indian,585,3.8,1123,Casual Dining,Budget,Yes,No
+188,Fresh Feast 5,Ahmedabad,South Indian,292,4.1,926,Fine Dining,Mid,Yes,Yes
+189,Desi Aroma 5,Mumbai,Chinese,462,4.2,587,Casual Dining,Premium,Yes,Yes
+190,Flame & Grill 5,Mumbai,Street Food,1150,4.7,228,Quick Bites,Premium,Yes,No
+191,Garden Grub 5,Chennai,Chinese,246,3.8,1064,Cafe,Mid,Yes,Yes
+192,Plate Paradise 5,Jaipur,North Indian,1023,4.0,961,Cafe,Mid,No,No
+193,Dine Divine 5,Kolkata,Chinese,535,4.3,384,Cafe,Mid,Yes,No
+194,Rustic Rasoi 5,Bangalore,South Indian,255,4.5,992,Cafe,Premium,Yes,Yes
+195,The Urban Plate 5,Ahmedabad,Mughlai,1183,4.5,324,Casual Dining,Mid,No,Yes
+196,Mouthful Mansion 5,Pune,Street Food,1067,3.4,1158,Casual Dining,Budget,No,Yes
+197,The Taste Bud 5,Ahmedabad,Mughlai,554,4.3,466,Quick Bites,Mid,No,No
+198,Sizzle & Serve 5,Kolkata,North Indian,1239,4.5,682,Fine Dining,Mid,Yes,No
+199,Heavenly Bites 5,Delhi,Street Food,946,4.0,627,Cafe,Premium,Yes,No
+200,The Food Court 5,Pune,North Indian,1432,3.9,1059,Casual Dining,Mid,Yes,Yes
+202,PALA,Delhi,South,400,3.81,600,Casual Dining,Premium,No,Yes
+203,Ramadev,mumbai,Italyian,400,4.18,50,Casual Dining,Mid,Yes,Yes
+204,Siri,Hyderbad,south,500,3.58,600,Fine Dining,Premium,No,Yes
